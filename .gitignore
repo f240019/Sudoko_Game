@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*_crop.png
+*_crop2.png
+page4-4.png
